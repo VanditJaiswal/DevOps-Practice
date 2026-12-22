@@ -24,4 +24,16 @@ df -h : gives us the disk info, free space and occupied space
 free -h : gives us the memory(RAM) information ie total, used, free etc
 
 
+mkdir for making directories 
+mkdir dir1 dir2 dir3 or mkdir -p parent/{dir1,dir2,dir3} for making multiple directories
+touch for making empty files
+touch parent/{file1.txt,file2.txt,file3.txt} for multiple files within a directory
+
+
+A folder tree in linux looks like:
+<img width="409" height="307" alt="Screenshot 2026-12-18 210725" src="https://github.com/user-attachments/assets/424893f2-a188-4719-85d3-7d8c05b271f1" />
+
+
+
+
 
