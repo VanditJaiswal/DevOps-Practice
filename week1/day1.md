@@ -31,6 +31,7 @@ touch parent/{file1.txt,file2.txt,file3.txt} for multiple files within a directo
 
 
 A folder tree in linux looks like:
+
 <img width="409" height="307" alt="Screenshot 2026-12-18 210725" src="https://github.com/user-attachments/assets/424893f2-a188-4719-85d3-7d8c05b271f1" />
 
 
