@@ -26,6 +26,7 @@ free -h : gives us the memory(RAM) information ie total, used, free etc
 
 mkdir for making directories 
 mkdir dir1 dir2 dir3 or mkdir -p parent/{dir1,dir2,dir3} for making multiple directories
+
 touch for making empty files
 touch parent/{file1.txt,file2.txt,file3.txt} for multiple files within a directory
 
